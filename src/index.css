@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  /* Primary - Verde Bosque */
+  --color-primary-50: #f0f7ee;
+  --color-primary-100: #dcedd9;
+  --color-primary-200: #bcddb6;
+  --color-primary-300: #8fc687;
+  --color-primary-400: #5fa654;
+  --color-primary-500: #4a9447;
+  --color-primary-600: #2d6a2b;
+  --color-primary-700: #245421;
+  --color-primary-800: #1b4a1a;
+  --color-primary-900: #163c15;
+  --color-primary-950: #0a1f09;
+
+  /* Secondary - Tierra Hongo */
+  --color-secondary-50: #fdf8ee;
+  --color-secondary-100: #f9edd4;
+  --color-secondary-200: #f2d9a4;
+  --color-secondary-300: #e9c170;
+  --color-secondary-400: #dfa645;
+  --color-secondary-500: #c4a055;
+  --color-secondary-600: #8b6914;
+  --color-secondary-700: #6b5010;
+  --color-secondary-800: #5c4209;
+  --color-secondary-900: #4a3408;
+
+  /* Accent - Verde Fresco */
+  --color-accent-400: #a5d464;
+  --color-accent-500: #7cb342;
+  --color-accent-600: #5d8c2e;
+
+  /* Fungi Dark */
+  --color-fungi-900: #1a2e0a;
+  --color-fungi-800: #243d12;
+  --color-fungi-700: #2d5016;
+  --color-fungi-600: #3a6320;
+
+  /* Background */
+  --color-bg-sage: #f1f8e9;
+  --color-bg-light: #e8f5e9;
+
+  /* Status */
+  --color-success: #388e3c;
+  --color-warning: #f57f17;
+  --color-danger: #c62828;
+  --color-info: #0277bd;
+
+  /* Text */
+  --color-text-muted: #4a5f3a;
+  --color-text-dark: #1a2e0a;
+
+  /* Font */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-text-dark);
+    background-color: var(--color-bg-sage);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+
+  /* Scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-bg-light);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-primary-300);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-primary-500);
+  }
+}
